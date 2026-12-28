@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arasy Al Kautsar | Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['"Space Grotesk"','sans-serif'],jp:['"Noto Sans JP"','sans-serif']}}}}</script>
+<style>.vertical-text{writing-mode:vertical-rl;text-orientation:upright}</style>
+</head>
+<body class="bg-[#f8f8f8] font-sans text-[#050505] overflow-x-hidden selection:bg-red-500 selection:text-white">
+<nav class="fixed left-4 top-1/2 -translate-y-1/2 z-50 hidden md:flex flex-col gap-3 mix-blend-difference">
+ <a href="#home" title="Home" class="w-12 h-12 flex items-center justify-center border border-current text-gray-500 font-jp font-bold hover:bg-white hover:text-black transition">家</a>
+ <a href="#status" title="Status" class="w-12 h-12 flex items-center justify-center border border-current text-gray-500 font-jp font-bold hover:bg-white hover:text-black transition">状態</a>
+ <a href="#skills" title="Skills" class="w-12 h-12 flex items-center justify-center border border-current text-gray-500 font-jp font-bold hover:bg-white hover:text-black transition">技術</a>
+ <a href="#projects" title="Projects" class="w-12 h-12 flex items-center justify-center border border-current text-gray-500 font-jp font-bold hover:bg-white hover:text-black transition">作品</a>
+ <a href="#github" title="Github" class="w-12 h-12 flex items-center justify-center border border-current text-gray-500 font-jp font-bold hover:bg-white hover:text-black transition">開発</a>
+ <a href="#achievements" title="Achievements" class="w-12 h-12 flex items-center justify-center border border-current text-gray-500 font-jp font-bold hover:bg-white hover:text-black transition">実績</a>
+ <a href="#history" title="History" class="w-12 h-12 flex items-center justify-center border border-current text-gray-500 font-jp font-bold hover:bg-white hover:text-black transition">経歴</a>
+ <a href="#contact" title="Contact" class="w-12 h-12 flex items-center justify-center border border-current text-gray-500 font-jp font-bold hover:bg-white hover:text-black transition">連絡</a>
+</nav>
+
+<header id="home" class="relative min-h-screen flex flex-col items-center justify-center gap-8 px-4 py-24">
+ <div class="absolute top-6 left-6 md:left-24 font-jp font-black text-6xl md:text-9xl">粋</div>
+ <div class="absolute right-3 md:right-16 top-1/2 -translate-y-1/2 vertical-text font-jp font-black text-4xl md:text-8xl tracking-widest opacity-20 md:opacity-90 pointer-events-none">生き物</div>
+ <div class="relative text-center bg-white/60 backdrop-blur p-8 rounded-[2rem] border border-white shadow-sm max-w-3xl">
+  <p class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-3"><span class="inline-block w-2 h-2 bg-red-600 rounded-full animate-pulse mr-2"></span>Welcome to my Portfolio</p>
+  <h1 class="text-4xl md:text-6xl font-bold mb-3">Hello, I'm <span class="text-red-600">Arasy.</span></h1>
+  <p class="text-gray-700 text-lg">Web Developer, IoT, dan Data Entry dari Semarang.</p>
+ </div>
+ <img src="images/arasy.jpg" alt="Foto Arasy Al Kautsar Panji" class="relative h-96 w-72 object-cover rounded-[2rem] shadow-2xl border-4 border-white">
+ <div class="relative flex flex-wrap justify-center gap-6">
+  <div class="bg-[#0a0b14] text-white rounded-[2.5rem] p-6 w-56"><p class="text-sm opacity-60">Core</p><p class="text-3xl font-bold">Web</p><p>Developer</p></div>
+  <div class="bg-white rounded-[2.5rem] p-6 w-56 shadow-xl"><p class="text-sm text-gray-500">Stack</p><p class="text-3xl font-bold">Laravel</p><p>PHP / IoT</p></div>
+  <div class="bg-white/60 border border-white rounded-[2.5rem] p-6 w-56 shadow"><p class="text-sm text-gray-500">Base</p><p class="text-3xl font-bold">SMG</p><p>Semarang, ID</p></div>
+ </div>
+</header>
+
+<section id="status" class="max-w-6xl mx-auto px-6 py-24">
+ <p class="text-red-600 font-bold tracking-widest text-sm uppercase">Operator Profile</p>
+ <h2 class="text-4xl md:text-6xl font-bold uppercase mb-6">Arasy Al Kautsar Panji</h2>
+ <p class="text-lg text-gray-700 max-w-3xl">Mahasiswa semester 7 Sistem dan Teknologi Informasi. Fokus pada web dengan PHP dan Laravel, berpengalaman di IoT, serta teliti dalam entry data dan pengarsipan dokumen.</p>
+</section>
+
+<section id="skills" class="max-w-6xl mx-auto px-6 py-24">
+ <h2 class="text-5xl md:text-7xl font-bold uppercase border-b-2 border-black pb-6 mb-10">Arsenal</h2>
+ <div class="grid md:grid-cols-4 gap-6">
+   <div class="bg-[#0a0b14] text-white md:col-span-2 p-8 rounded-[2rem] border-2 border-gray-200 hover:-translate-y-2 hover:shadow-2xl transition">
+   <h3 class="text-3xl font-bold">Main Arsenal</h3><p class="uppercase text-sm opacity-60 mb-6">Web</p>
+   <div class="flex flex-wrap gap-2"><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">Laravel</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">PHP</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">JavaScript</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">Bootstrap</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">Tailwind</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">REST API</span></div>
+  </div>
+   <div class="bg-white md:col-span-2 p-8 rounded-[2rem] border-2 border-gray-200 hover:-translate-y-2 hover:shadow-2xl transition">
+   <h3 class="text-3xl font-bold">Knowledge Vault</h3><p class="uppercase text-sm opacity-60 mb-6">Database</p>
+   <div class="flex flex-wrap gap-2"><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">MySQL</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">PostgreSQL</span></div>
+  </div>
+   <div class="bg-red-600 text-white md:col-span-2 p-8 rounded-[2rem] border-2 border-gray-200 hover:-translate-y-2 hover:shadow-2xl transition">
+   <h3 class="text-3xl font-bold">Field Devices</h3><p class="uppercase text-sm opacity-60 mb-6">IoT</p>
+   <div class="flex flex-wrap gap-2"><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">ESP32</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">Arduino IDE</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">MQTT</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">OTA</span></div>
+  </div>
+   <div class="bg-white md:col-span-2 p-8 rounded-[2rem] border-2 border-gray-200 hover:-translate-y-2 hover:shadow-2xl transition">
+   <h3 class="text-3xl font-bold">Paperwork Blade</h3><p class="uppercase text-sm opacity-60 mb-6">Data Entry &amp; Admin</p>
+   <div class="flex flex-wrap gap-2"><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">Entry Data</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">Scanning</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">Arsip Digital</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">Invoice</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">Excel</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">Word</span><span class="px-3 py-1 rounded-md border border-current text-sm font-bold">Google Workspace</span></div>
+  </div>
+  </div>
+</section>
+
+<section id="projects" class="bg-[#0a0b14] text-white py-24"><div class="max-w-6xl mx-auto px-6">
+ <h2 class="text-5xl md:text-7xl font-bold uppercase mb-10">Projects</h2>
+ <div class="grid md:grid-cols-3 gap-6">
+   <article class="p-8 rounded-[2rem] bg-white/5 border border-white/10 hover:border-red-600 transition">
+   <h3 class="text-2xl font-bold mb-3">Web Desa Lumeneng</h3><p class="text-gray-400 mb-4">Web terpadu desa berbasis Laravel: layanan warga dan penghitung kunjungan.</p>
+   <a href="https://desalumeneng.id" target="_blank" rel="noopener" class="text-red-500 font-bold break-all">https://desalumeneng.id ↗</a>  </article>
+   <article class="p-8 rounded-[2rem] bg-white/5 border border-white/10 hover:border-red-600 transition">
+   <h3 class="text-2xl font-bold mb-3">Portal Desa Wates</h3><p class="text-gray-400 mb-4">Portal desa berbasis Laravel untuk klien, termasuk unggah peta desa.</p>
+   <a href="https://sipaduwates.my.id" target="_blank" rel="noopener" class="text-red-500 font-bold break-all">https://sipaduwates.my.id ↗</a>  </article>
+   <article class="p-8 rounded-[2rem] bg-white/5 border border-white/10 hover:border-red-600 transition">
+   <h3 class="text-2xl font-bold mb-3">Deteksi Dini Longsor</h3><p class="text-gray-400 mb-4">Alat ESP32 dengan sensor dan sirene, terhubung ke web melalui MQTT.</p>
+     </article>
+   <article class="p-8 rounded-[2rem] bg-white/5 border border-white/10 hover:border-red-600 transition">
+   <h3 class="text-2xl font-bold mb-3">Shoe E-Commerce</h3><p class="text-gray-400 mb-4">Aplikasi penjualan sepatu: autentikasi, produk, pembayaran, dan pesanan.</p>
+     </article>
+   <article class="p-8 rounded-[2rem] bg-white/5 border border-white/10 hover:border-red-600 transition">
+   <h3 class="text-2xl font-bold mb-3">Archive Management</h3><p class="text-gray-400 mb-4">Pembaruan modul aplikasi arsip digital di Indoarsip.</p>
+     </article>
+   <article class="p-8 rounded-[2rem] bg-white/5 border border-white/10 hover:border-red-600 transition">
+   <h3 class="text-2xl font-bold mb-3">Disaster Data Report</h3><p class="text-gray-400 mb-4">Pelaporan data kebencanaan berbasis Excel dan web di BPBD.</p>
+     </article>
+  </div>
+</div></section>
+
+<section id="github" class="max-w-6xl mx-auto px-6 py-24">
+ <h2 class="text-5xl md:text-7xl font-bold uppercase mb-4">GitHub</h2>
+ <p class="mb-8"><a href="https://github.com/ArasyAl475" target="_blank" rel="noopener" class="text-red-600 font-bold">@ArasyAl475 ↗</a> <span id="gh-count" class="text-gray-500"></span></p>
+ <div class="bg-white p-6 rounded-[2rem] shadow overflow-x-auto mb-8"><img src="https://ghchart.rshah.org/ff0000/ArasyAl475" alt="Grafik kontribusi GitHub" class="min-w-[700px] w-full"></div>
+ <div class="grid md:grid-cols-2 gap-6">
+  <div><h3 class="text-2xl font-bold uppercase mb-4">Repo Terbaru</h3><div id="gh-repos" class="space-y-3">Memuat...</div></div>
+  <div class="bg-[#0a0b14] text-white p-6 rounded-[2rem]"><h3 class="text-2xl font-bold uppercase mb-4">Commit Terakhir</h3><div id="gh-commits" class="space-y-4 font-mono text-sm">Memuat...</div></div>
+ </div>
+</section>
+<script>
+(async () => {
+ const api = 'https://api.github.com', user = 'ArasyAl475';
+ const get = async u => { const r = await fetch(api + u); if (!r.ok) throw r.status; return r.json(); };
+ const el = (tag, text, cls) => { const e = document.createElement(tag); e.textContent = text; e.className = cls || ''; return e; };
+ const link = (url, cls, ...kids) => { const a = el('a', '', cls); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.append(...kids); return a; };
+ const repoBox = document.getElementById('gh-repos'), commitBox = document.getElementById('gh-commits');
+ try {
+  const repos = await get(`/users/${user}/repos?sort=pushed&per_page=100`);
+  document.getElementById('gh-count').textContent = `· ${repos.length} repositori publik`;
+  repoBox.replaceChildren(...repos.slice(0, 6).map(r => link(r.html_url, 'block bg-white p-4 rounded-2xl shadow hover:-translate-y-1 transition',
+   el('b', r.name, 'block'), el('span', r.language || 'Lainnya', 'text-sm text-gray-500'))));
+  const lists = await Promise.all(repos.filter(r => !r.fork).slice(0, 4).map(r =>
+   get(`/repos/${user}/${r.name}/commits?per_page=3`).then(c => c.map(x => ({ ...x, repo: r.name }))).catch(() => [])));
+  const commits = lists.flat().sort((a, b) => new Date(b.commit.author.date) - new Date(a.commit.author.date)).slice(0, 6);
+  commitBox.replaceChildren(...commits.map(c => link(c.html_url, 'block border-l-2 border-red-600 pl-3',
+   el('span', c.commit.message.split('\n')[0], 'block'),
+   el('span', `${c.repo} · ${new Date(c.commit.author.date).toLocaleDateString('id-ID')}`, 'text-gray-400'))));
+ } catch (e) {
+  repoBox.textContent = commitBox.textContent = 'Data GitHub belum bisa dimuat. Lihat langsung di profil GitHub.';
+ }
+})();
+</script>
+
+<section id="achievements" class="max-w-6xl mx-auto px-6 py-24">
+ <h2 class="text-5xl md:text-7xl font-bold uppercase mb-10">Awards</h2>
+ <div class="grid md:grid-cols-3 gap-4">
+   <div class="bg-white p-6 rounded-2xl shadow border-l-4 border-red-600"><h3 class="font-bold">Database &amp; RESTful API</h3><p class="text-gray-500 text-sm">Dicoding · 2024</p></div>
+   <div class="bg-white p-6 rounded-2xl shadow border-l-4 border-red-600"><h3 class="font-bold">Learn Go for Web Backend</h3><p class="text-gray-500 text-sm">Udemy · 2024</p></div>
+   <div class="bg-white p-6 rounded-2xl shadow border-l-4 border-red-600"><h3 class="font-bold">Back-End Web Dev (PHP)</h3><p class="text-gray-500 text-sm">Udemy · 2023</p></div>
+   <div class="bg-white p-6 rounded-2xl shadow border-l-4 border-red-600"><h3 class="font-bold">Dasar AWS Cloud</h3><p class="text-gray-500 text-sm">Dicoding · 2023</p></div>
+   <div class="bg-white p-6 rounded-2xl shadow border-l-4 border-red-600"><h3 class="font-bold">Juara 2 Lomba Website</h3><p class="text-gray-500 text-sm">Tim, magang Infolahta</p></div>
+  </div>
+</section>
+
+<section id="history" class="max-w-6xl mx-auto px-6 py-24">
+ <h2 class="text-5xl md:text-7xl font-bold uppercase mb-10">History</h2>
+ <div class="grid md:grid-cols-2 gap-10">
+   <div><h3 class="text-2xl font-bold uppercase mb-6">Academy</h3>
+     <div class="bg-white p-8 rounded-[2rem] shadow-xl mb-6">
+    <p class="text-xs font-bold uppercase text-red-500 mb-2">2023 - Sekarang</p><h4 class="text-xl font-bold">S1 Sistem &amp; Teknologi Informasi</h4>
+    <p class="text-sm font-bold uppercase opacity-60 mb-3">Universitas IVET Semarang</p><p class="text-sm opacity-80">Mahasiswa semester 7.</p>
+   </div>
+     <div class="bg-white p-8 rounded-[2rem] shadow-xl mb-6">
+    <p class="text-xs font-bold uppercase text-red-500 mb-2">2020 - 2023</p><h4 class="text-xl font-bold">Rekayasa Perangkat Lunak</h4>
+    <p class="text-sm font-bold uppercase opacity-60 mb-3">SMKN 10 Semarang</p><p class="text-sm opacity-80">Logika pemrograman, database, dan web.</p>
+   </div>
+    </div>
+   <div><h3 class="text-2xl font-bold uppercase mb-6">Field Ops</h3>
+     <div class="bg-[#1a1a1a] text-white p-8 rounded-[2rem] shadow-xl mb-6">
+    <p class="text-xs font-bold uppercase text-red-500 mb-2">18 Agu - 18 Nov 2026</p><h4 class="text-xl font-bold">Staf Administrasi Filing</h4>
+    <p class="text-sm font-bold uppercase opacity-60 mb-3">PT GPI, Semarang</p><p class="text-sm opacity-80">Filing dokumen, pendataan, invoice, dan pengecekan data keuangan.</p>
+   </div>
+     <div class="bg-[#1a1a1a] text-white p-8 rounded-[2rem] shadow-xl mb-6">
+    <p class="text-xs font-bold uppercase text-red-500 mb-2">2024 - 2026</p><h4 class="text-xl font-bold">Magang Arsip Digital &amp; IT</h4>
+    <p class="text-sm font-bold uppercase opacity-60 mb-3">Indoarsip, Semarang</p><p class="text-sm opacity-80">Entry data, scanning, quality check, backup, dan pembaruan modul aplikasi.</p>
+   </div>
+     <div class="bg-[#1a1a1a] text-white p-8 rounded-[2rem] shadow-xl mb-6">
+    <p class="text-xs font-bold uppercase text-red-500 mb-2">2025</p><h4 class="text-xl font-bold">Magang IT</h4>
+    <p class="text-sm font-bold uppercase opacity-60 mb-3">Infolahta Kodam IV/Diponegoro</p><p class="text-sm opacity-80">Membantu pengembangan web inventaris dan tim lomba website (juara 2).</p>
+   </div>
+     <div class="bg-[#1a1a1a] text-white p-8 rounded-[2rem] shadow-xl mb-6">
+    <p class="text-xs font-bold uppercase text-red-500 mb-2">2022 - 2023</p><h4 class="text-xl font-bold">Magang SMK Data Kebencanaan</h4>
+    <p class="text-sm font-bold uppercase opacity-60 mb-3">BPBD Kota Semarang</p><p class="text-sm opacity-80">Entry dan pengolahan data kebencanaan, pelaporan, dan arsip.</p>
+   </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact" class="bg-[#050505] text-white text-center px-6 py-20">
+ <h2 class="text-4xl font-bold mb-6">Let's <span class="text-red-600">Connect.</span></h2>
+ <p class="mb-2"><a href="mailto:yeagera058@gmail.com" class="hover:text-red-500">yeagera058@gmail.com</a></p>
+ <p><a href="https://github.com/ArasyAl475" target="_blank" rel="noopener" class="hover:text-red-500">github.com/ArasyAl475</a></p>
+</footer>
+</body>
+</html>
